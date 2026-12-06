@@ -9,11 +9,11 @@ DATA WE COLLECT
 
 Account data
 
-You sign in with Google or Apple. From them we receive your email address, your name and, if available, your profile picture. We use your name and profile picture to show them on your public profile and public notes. If you use "Hide My Email" with Apple, we receive only the relay address that Apple gives us.
+You sign in with Google or Apple. From them we receive your email address, your name and, if available, your profile picture. We use your name and profile picture to show them in your account in the apps and on the website. If you use "Hide My Email" with Apple, we receive only the relay address that Apple gives us.
 
 Your notes and files
 
-We store the notes, links, images and files that you add to the Service so that we can sync them between your devices and the website. Notes are private by default. If you make a note public, anyone can see it on our website, and search engines may index it.
+We store the notes, links, images and files that you add to the Service so that we can sync them between your devices and the website. Your notes and files are private: they are visible only to you.
 We do not send the content of your notes or files to AI providers.
 
 Technical data
@@ -32,7 +32,7 @@ We use your email address to send you messages about your account and the Servic
 HOW WE USE YOUR DATA
 
 We use your data to:
-- provide the Service: store and sync your notes, show your public notes and profile;
+- provide the Service: store and sync your notes and files;
 - sign you in and keep your account secure;
 - send you emails about your account and the Service;
 - find and fix errors and improve the Service;
@@ -60,7 +60,7 @@ We do not share your personal data with third parties except with the service pr
 - Hetzner Online GmbH - servers and databases (data center in Germany): https://www.hetzner.com/legal/privacy-policy
 - Cloudflare, Inc. - content delivery network, protection against attacks, file storage (Cloudflare R2), Web Analytics: https://www.cloudflare.com/privacypolicy/
 - DigitalOcean, LLC - storage of some older images: https://www.digitalocean.com/legal/privacy-policy
-- Yandex - storage of encrypted backups (Yandex Disk). Backups are encrypted before upload and only we hold the decryption key: https://yandex.com/legal/confidential/
+- a cloud storage provider - storage of encrypted backups. Backups are encrypted before upload and only we hold the decryption key.
 - Resend - sending of emails: https://resend.com/legal/privacy-policy
 - Zoho Corporation - sending of emails: https://www.zoho.com/privacy.html
 - Google LLC - Sign in with Google, Firebase Authentication, Google Analytics for Firebase and Firebase Crashlytics (crash reports) in the apps: https://policies.google.com/privacy and https://firebase.google.com/support/privacy
@@ -75,13 +75,13 @@ The apps may ask for access to features of your device, for example to your phot
 DATA RETENTION AND ACCOUNT DELETION
 
 We keep your personal data only while your account exists and as long as necessary to provide the Service, to comply with our legal obligations, resolve disputes and enforce our policies.
-You can delete your account at any time in the app: Settings - Delete Account. When you delete your account, we delete or anonymize your personal data, notes and files within 30 days, unless we are required to keep certain information by law. Copies of deleted data may remain in our encrypted backups until those backups are deleted.
-To request deletion of your data without the app, write to privacy@thenote.app from the email address of your account.
+You can delete your account at any time in the app: Settings - Delete Account. Your account is deactivated immediately: you are signed out on all devices and can no longer sign in to it.
+To have your notes, files and email address permanently erased, send a request to privacy@thenote.app from the email address of your account, as described here: https://thenote.app/post/en/how-to-request-account-deletion-for-thenote-app-ho8odmzhvs . We process such requests within 30 days, unless we are required to keep certain information by law. Copies of deleted data may remain in our encrypted backups.
 
 
 INTERNATIONAL DATA TRANSFERS
 
-Your information may be transferred to and processed in countries other than your country of residence, including Germany, the United States and Russia (encrypted backups). These countries may have data protection laws that are different from the laws of your country. We take appropriate measures to keep your personal data protected in accordance with this Privacy Policy.
+Your information may be transferred to and processed in countries other than your country of residence, including Germany and the United States. These countries may have data protection laws that are different from the laws of your country. We take appropriate measures to keep your personal data protected in accordance with this Privacy Policy.
 
 
 SECURITY

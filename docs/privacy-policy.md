@@ -1,156 +1,143 @@
-Please read this Privacy Policy ("Privacy Policy") carefully before using the TheNote.app website and apps (the "Service").
-This Privacy Policy is incorporated into the Terms of Use ( https://thenote.app/post/en/terms-and-conditions-jqkhfe0khn ) governing your use of any of our TheNote.app services.
+Please read this Privacy Policy ("Privacy Policy") carefully before using the TheNote.app website and apps (the "Service"). This Privacy Policy is part of the Terms and Conditions ( https://thenote.app/post/en/terms-and-conditions-jqkhfe0khn ) that govern your use of the Service.
 
-At TheNote.app we understand that your privacy is of critical importance. This Privacy Policy describes what information we collect from you via Service and how we use and disclose such information.
+At TheNote.app we understand that your privacy is of critical importance. This Privacy Policy describes what information we collect when you use the Service, how we use it, who helps us process it and what choices you have.
 
-This Privacy Policy does not apply to the third-party online/mobile store from which you install the Application or make payments, which may also collect and use data about you. We are not responsible for any of the data collected by any such third party.
-
-
-OUR USE OF COOKIES
-
-A cookie is a file containing an identifier (a string of letters and numbers) that is sent by a web server to a web browser and is stored by the browser. The identifier is then sent back to the server each time the browser requests a page from the server. Cookies may be either "persistent" cookies or "session" cookies: a persistent cookie will be stored by a web browser and will remain valid until its set expiry date, unless deleted by the user before the expiry date; a session cookie, on the other hand, will expire at the end of the user session, when the web browser is closed. Cookies do not typically contain any information that personally identifies a user, but personal information that we store about you may be linked to the information stored in and obtained from cookies.
-
-We use cookies for the following purposes:
-- authentication - we use cookies to identify you when you visit our website and as you navigate our website;
-- status - we use cookies to help us to determine if you are logged into our website;
-- security - we use cookies as an element of the security measures used to protect user accounts, including preventing fraudulent use of login credentials, and to protect our website and services generally;
-- analysis - we use cookies to help us to analyze the use and performance of our website and services.
-
-We use Google Analytics to analyze the use of our website. Google Analytics gathers information about website use by means of cookies. The information gathered relating to our website is used to create reports about the use of our website.
-Google's privacy policy is available at: https://www.google.com/policies/privacy
-
-Most browsers allow you to refuse to accept cookies and to delete cookies.
-The methods for doing so vary from browser to browser, and from version to version.
-You can however obtain up-to-date information about blocking and deleting cookies via these links:
-- Chrome: https://support.google.com/chrome/answer/95647?hl=en
-- Firefox: https://support.mozilla.org/en-US/kb/enable-and-disable-cookies-website-preferences
-- Opera: https://help.opera.com/en/latest/web-preferences/#cookies
-- Internet Explorer: https://support.microsoft.com/en-gb/help/17442/windows-internet-explorer-delete-manage-cookies
-- Safari: https://support.apple.com/en-gb/guide/safari/sfri11471/mac
-- Edge: https://privacy.microsoft.com/en-us/windows-10-microsoft-edge-and-privacy
-
-Please note that blocking cookies may have a negative impact on the functions of many websites, including our. Some features of the website may cease to be available to you.
+This Privacy Policy does not apply to the third-party app stores (Google Play, App Store, RuStore and others) from which you install the apps. These stores may collect and use data about you under their own policies, and we are not responsible for that data.
 
 
 DATA WE COLLECT
 
-Email Addresses
-We collect your email address on signing up through Google and Apple. We will use your email address for the purposes for which you provided it to us, and also from time to time to send you emails regarding the Service. You may opt out of such email communications at any time by clicking the “unsubscribe” button in the email. We will not share your email address with any third parties.
-If you are a resident of a country in the European Economic Area (EEA), please refer to the section below entitled “Additional Rights of EEA Residents.”
+Account data
 
-Registration Or Account Data
-We may collect other information from you when you register with our Service in order to use various features. Such information could include:
-- your name and profile picture to display on your public channel;
-- IP addresses and user agent info for reliability and stability of the Service.
-  We will not share your account data with any third parties.
-  If you are a resident of a country in the European Economic Area (EEA), please refer to the section below entitled “Additional Rights of EEA Residents.”
+You sign in with Google or Apple. From them we receive your email address, your name and, if available, your profile picture. We use your name and profile picture to show them on your public profile and public notes. If you use "Hide My Email" with Apple, we receive only the relay address that Apple gives us.
 
-Google & Apple Account
-We use a secure connection to your Google and Apple ID Account and data is safely stored in a folder where other apps have no access.
-Google Privacy Policy is available at: https://www.google.com/policies/privacy/
-Apple Privacy Policy is available at: https://www.apple.com/legal/privacy/en-ww/
+Your notes and files
 
-Mobile Device Access
-We may request access or permission to certain features from your mobile device (e.g. mobile device’s storage for files that you add to your notes in the Service). If you wish to change our access or permissions, you may do so in your device’s settings.
+We store the notes, links, images and files that you add to the Service so that we can sync them between your devices and the website. Notes are private by default. If you make a note public, anyone can see it on our website, and search engines may index it.
+We do not send the content of your notes or files to AI providers.
 
-Mobile Device Data
-We may collect device information such as your mobile device model, manufacturer and version of your operating system to evaluate system security and stability.
-We will not share your device data with any third parties.
-If you are a resident of a country in the European Economic Area (EEA), please refer to the section below entitled “Additional Rights of EEA Residents.”
+Technical data
+
+To keep the Service reliable and secure we collect IP addresses, browser user agent, device model and manufacturer, operating system version, app version and an installation identifier. Our servers keep request logs that contain IP addresses and user agents.
+
+Usage data
+
+We collect basic events about how the website and apps are used (for example, opening the app or clicking a button) to understand which features are useful. In the apps this is done with Google Analytics for Firebase (see "Service providers" below). On the website we use privacy-friendly Cloudflare Web Analytics and our own event tracking, which do not use cookies.
+
+Email
+
+We use your email address to send you messages about your account and the Service. From time to time we may also send you news about the Service. You can unsubscribe from these emails at any time with the "unsubscribe" link in every such email. Our emails may contain links that let us see whether a link was clicked.
 
 
-DATA RETENTION
+HOW WE USE YOUR DATA
 
-We retain your personal data only for as long as necessary to provide you with our Service and as described in this Privacy Policy. We will also retain and use your information to the extent necessary
-to comply with our legal obligations, resolve disputes, and enforce our policies.
-When you delete your account, we will delete or anonymize your personal data within 30 days, unless we are required to retain certain information for legal purposes.
+We use your data to:
+- provide the Service: store and sync your notes, show your public notes and profile;
+- sign you in and keep your account secure;
+- send you emails about your account and the Service;
+- find and fix errors and improve the Service;
+- prevent abuse and comply with our legal obligations.
+
+We do not sell your personal data and we do not use it for advertising.
+
+
+COOKIES
+
+A cookie is a small file that a website stores in your browser. Our website uses only strictly necessary cookies, which are needed for the website to work:
+- authentication - to recognize you when you sign in and as you navigate the website;
+- status - to know whether you are signed in;
+- security - to protect your account and the website, including protection against forged requests;
+- preferences - to remember your interface language and your preferred language for content.
+
+We do not use advertising cookies or third-party tracking cookies.
+
+Most browsers let you block or delete cookies in their settings. If you block cookies, you will not be able to sign in to the website.
+
+
+SERVICE PROVIDERS
+
+We do not share your personal data with third parties except with the service providers that help us run the Service. They process data on our behalf and only for the purposes listed here:
+- Hetzner Online GmbH - servers and databases (data center in Germany): https://www.hetzner.com/legal/privacy-policy
+- Cloudflare, Inc. - content delivery network, protection against attacks, file storage (Cloudflare R2), Web Analytics: https://www.cloudflare.com/privacypolicy/
+- DigitalOcean, LLC - storage of some older images: https://www.digitalocean.com/legal/privacy-policy
+- Yandex - storage of encrypted backups (Yandex Disk). Backups are encrypted before upload and only we hold the decryption key: https://yandex.com/legal/confidential/
+- Resend - sending of emails: https://resend.com/legal/privacy-policy
+- Zoho Corporation - sending of emails: https://www.zoho.com/privacy.html
+- Google LLC - Sign in with Google, Firebase Authentication, Google Analytics for Firebase and Firebase Crashlytics (crash reports) in the apps: https://policies.google.com/privacy and https://firebase.google.com/support/privacy
+- Apple Inc. - Sign in with Apple: https://www.apple.com/legal/privacy/
+
+
+MOBILE DEVICE ACCESS
+
+The apps may ask for access to features of your device, for example to your photos or files when you add an image or a file to a note. You can change these permissions at any time in your device settings.
+
+
+DATA RETENTION AND ACCOUNT DELETION
+
+We keep your personal data only while your account exists and as long as necessary to provide the Service, to comply with our legal obligations, resolve disputes and enforce our policies.
+You can delete your account at any time in the app: Settings - Delete Account. When you delete your account, we delete or anonymize your personal data, notes and files within 30 days, unless we are required to keep certain information by law. Copies of deleted data may remain in our encrypted backups until those backups are deleted.
+To request deletion of your data without the app, write to privacy@thenote.app from the email address of your account.
+
 
 INTERNATIONAL DATA TRANSFERS
 
-Your information may be transferred to and processed in countries other than your country of residence. These countries may have data protection laws that are different from the laws of your country. We take appropriate safeguards to require that your personal data will remain protected in accordance with this
-Privacy Policy.
+Your information may be transferred to and processed in countries other than your country of residence, including Germany, the United States and Russia (encrypted backups). These countries may have data protection laws that are different from the laws of your country. We take appropriate measures to keep your personal data protected in accordance with this Privacy Policy.
+
+
+SECURITY
+
+We use administrative and technical measures to protect your personal information: encrypted connections (HTTPS), restricted access to servers and databases, and encrypted backups. While we take reasonable steps to protect your data, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against interception or misuse.
+
+
+CHILDREN'S PRIVACY
+
+The Service is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and you believe that your child has provided us with personal data, please contact us at privacy@thenote.app and we will delete it.
+
+
+ADDITIONAL RIGHTS OF EEA (EUROPEAN ECONOMIC AREA) AND UK RESIDENTS
+
+If you are a resident of the EEA or the UK, you have the right to:
+- access your personal data;
+- correct inaccurate personal data;
+- have your personal data deleted;
+- restrict or object to further processing of your personal data;
+- receive your personal data in a portable format;
+- lodge a complaint with the data protection supervisory authority in the country of your residence, your place of work or the place of the alleged infringement.
+
+We process your data to perform our agreement with you (to provide the Service), on the basis of our legitimate interests (security, error reporting, improving the Service) and, where required, on the basis of your consent.
+You can exercise these rights by writing to privacy@thenote.app.
 
 
 CALIFORNIA PRIVACY RIGHTS (CCPA)
 
 If you are a California resident, you have the right to:
-- Know what personal data is being collected about you
-- Know whether your personal data is sold or disclosed and to whom
-- Say no to the sale of personal data
-- Access your personal data
-- Request deletion of your personal data
-- Not be discriminated against for exercising your privacy rights
-  To exercise these rights, contact us at: privacy@thenote.app
-
-
-CHILDREN'S PRIVACY
-
-Our Service is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. If we become aware that we have collected personal data from children without verification of parental consent, we take steps to remove that information from our servers.
-
-THIRD-PARTY SERVICES
-
-We use the following third party services for our Android and iOS apps
-
-Google Analytics (Google Inc.)
-- this service helps us to collect and analyze usage data in order to understand usage patterns and to improve our Android and iOS apps;
-- personal data collected: various usage and device data such as unique device identifiers, usage data and anonymized IP addresses
-- privacy policy is available at: https://policies.google.com/privacy
-
-Firebase Crash Reporting (Google Inc.)
-- this service helps us to identify crashes and errors in our apps. It helps us to improve reliability and stability of our Android and iOS apps;
-- personal data collected: Instance IDs, Crash traces;
-- privacy policy is available at: https://firebase.google.com/support/privacy
-
-
-ADDITIONAL RIGHTS OF EEA (EUROPEAN ECONOMIC AREA) RESIDENTS
-
-If you are a resident of a country in the EEA, you have the rights, among others, to:
+- know what personal data we collect about you;
+- know whether your personal data is sold or disclosed and to whom;
+- say no to the sale of personal data (we do not sell personal data);
 - access your personal data;
-- ensure the accuracy of your personal data;
-- the right to have us delete your personal data;
-- the right to restrict further processing of your personal data;
-- the right to complain to a supervisory authority in your country of residence in the event that data is misused.
+- request deletion of your personal data;
+- not be discriminated against for exercising your privacy rights.
 
-If you believe that our processing of your personal information infringes data protection laws, you have a legal right to lodge a complaint with a supervisory authority responsible for data protection.
-You may do so in the EU member state of your residence, your place of work or the place of the alleged infringement.
-You may exercise any of your rights in relation to your personal data by written notice to us addressed to the following: privacy@thenote.app
+To exercise these rights, contact us at privacy@thenote.app.
 
 
 THIRD-PARTY WEBSITES
 
-Service may contain links to third-party websites and applications of interest, including advertisements and external services, that are not affiliated with us. Once you have used these links to leave the Service, any information you provide to these third parties is not covered by this Privacy Policy, and we cannot guarantee the safety and privacy of your information. Before visiting and providing any information to any third-party websites, you should inform yourself of the privacy policies and practices (if any) of the third party responsible for that website, and should take those steps necessary to, in your discretion, protect the privacy of your information. We are not responsible for the content or privacy and security practices and policies of any third parties, including other sites, services or applications that may be linked to or from the Service.
-
-
-PUSH NOTIFICATIONS
-
-We may request to send you push notifications regarding your account or the Service. If you wish to opt-out from receiving these types of communications, you may turn them off in your device's settings.
-
-
-SECURITY
-
-We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse. Any information disclosed online is vulnerable to interception and misuse by unauthorized parties.
-
-
-WHERE WE STORE YOUR INFORMATION
-
-All information stored on servers hosted by the DigitalOcean.
-DigitalOcean privacy policy is available at: https://www.digitalocean.com/legal/privacy-policy
+Notes in the Service may contain links to third-party websites and services that are not affiliated with us. Information you provide to these third parties is not covered by this Privacy Policy. Please check their privacy policies before providing them any information.
 
 
 SALE OF BUSINESS OR ASSETS
 
-In the event that the Site or substantially all of its assets is sold or disposed of as a going concern, whether by merger, sale of assets or otherwise, or in the event of an insolvency, bankruptcy or receivership, the information we have collected about you may be one of the assets sold or merged in connection with that transaction.
+If the Service or substantially all of its assets is sold or transferred, including by merger, or in the event of insolvency, the information we have collected about you may be one of the assets transferred.
 
 
 CHANGES TO THE PRIVACY POLICY
 
-We may change this Privacy Policy from time to time. The most recent version of the Privacy Policy will always be posted on the Service, with the "Last update" posted at the bottom of the Policy. We may revise and update this Privacy Policy if our practices change, as technology changes, or as we add new services or change existing ones. If we make any material changes to our Privacy Policy or how we handle your personal information, or we are going to use any personal information in a manner that is materially different from that stated in our Privacy Policy at the time we collected such information, we will give you a reasonable opportunity to consent to the change. If you do not consent, your personal information will be used as agreed to under the terms of the privacy policy in effect at the time we obtained that information. By using our Service after the “Last update”, you are deemed to consent to our then-current privacy policy. We will use information previously obtained in accordance with the Privacy Policy in effect when the information was obtained from you.
+We may change this Privacy Policy from time to time, for example when our practices or the Service change. The most recent version is always available on our website, with the date of the last update at the bottom. If we make material changes, we will notify you in the Service or by email before they take effect. By continuing to use the Service after the changes take effect, you accept the updated Privacy Policy.
 
 
 CONTACTING US
 
-If you have any questions about this Privacy Policy, or the practices of the Service, please contact us at:
-TheNote.app
-privacy@thenote.app
+If you have any questions about this Privacy Policy or about your data, please contact us at privacy@thenote.app.
 
-Last updated: June 01, 2026
+Last updated: December 6, 2026

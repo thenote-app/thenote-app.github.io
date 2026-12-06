@@ -75,8 +75,8 @@ The apps may ask for access to features of your device, for example to your phot
 DATA RETENTION AND ACCOUNT DELETION
 
 We keep your personal data only while your account exists and as long as necessary to provide the Service, to comply with our legal obligations, resolve disputes and enforce our policies.
-You can delete your account at any time in the app: Settings - Delete Account. Your account is deactivated immediately: you are signed out on all devices and can no longer sign in to it.
-To have your notes, files and email address permanently erased, send a request to privacy@thenote.app from the email address of your account, as described here: https://thenote.app/post/en/how-to-request-account-deletion-for-thenote-app-ho8odmzhvs . We process such requests within 30 days, unless we are required to keep certain information by law. Copies of deleted data may remain in our encrypted backups.
+You can delete your account at any time in the app: Settings - Delete Account, or by sending a request to privacy@thenote.app from the email address of your account, as described here: https://thenote.app/post/en/how-to-request-account-deletion-for-thenote-app-ho8odmzhvs .
+When you delete your account, you are signed out on all devices immediately, and we permanently delete your personal data, notes and files within 30 days, unless we are required to keep certain information by law. Copies of deleted data may remain in our encrypted backups.
 
 
 INTERNATIONAL DATA TRANSFERS

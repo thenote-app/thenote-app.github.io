@@ -24,6 +24,10 @@ Usage data
 
 We collect basic events about how the website and apps are used (for example, opening the app or clicking a button) to understand which features are useful. In the apps this is done with Google Analytics for Firebase (see "Service providers" below). On the website we use privacy-friendly Cloudflare Web Analytics and our own event tracking, which do not use cookies.
 
+Sign-up source
+
+When you open the website for the first time without being signed in, the website saves in your browser's local storage the first page you opened, the domain of the website you came from, the campaign tags of the link (utm_source, utm_medium, utm_campaign) and the time of the visit. This record stays in your browser for up to 30 days. If you create an account during that time, the record is sent to us once and stored with your account, so that we can see which pages bring new users. We do not record it for signed-in users and do not use it to follow you on other websites.
+
 Email
 
 We use your email address to send you messages about your account and the Service. From time to time we may also send you news about the Service. You can unsubscribe from these emails at any time with the "unsubscribe" link in every such email. Our emails may contain links that let us see whether a link was clicked.
@@ -51,6 +55,8 @@ A cookie is a small file that a website stores in your browser. Our website uses
 
 We do not use advertising cookies or third-party tracking cookies.
 
+Besides cookies, the website uses your browser's local storage to keep your interface settings and sign-in state and the sign-up source record described above. You can remove this data at any time by clearing the site data in your browser.
+
 Most browsers let you block or delete cookies in their settings. If you block cookies, you will not be able to sign in to the website.
 
 
@@ -59,7 +65,6 @@ SERVICE PROVIDERS
 We do not share your personal data with third parties except with the service providers that help us run the Service. They process data on our behalf and only for the purposes listed here:
 - Hetzner Online GmbH - servers and databases (data center in Germany): https://www.hetzner.com/legal/privacy-policy
 - Cloudflare, Inc. - content delivery network, protection against attacks, file storage (Cloudflare R2), Web Analytics: https://www.cloudflare.com/privacypolicy/
-- DigitalOcean, LLC - storage of some older images: https://www.digitalocean.com/legal/privacy-policy
 - a cloud storage provider - storage of encrypted backups. Backups are encrypted before upload and only we hold the decryption key.
 - Resend - sending of emails: https://resend.com/legal/privacy-policy
 - Zoho Corporation - sending of emails: https://www.zoho.com/privacy.html
@@ -140,4 +145,4 @@ CONTACTING US
 
 If you have any questions about this Privacy Policy or about your data, please contact us at privacy@thenote.app.
 
-Last updated: December 6, 2026
+Last updated: December 7, 2026

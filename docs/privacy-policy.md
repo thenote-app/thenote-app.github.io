@@ -2,7 +2,7 @@ Please read this Privacy Policy ("Privacy Policy") carefully before using the Th
 
 At TheNote.app we understand that your privacy is of critical importance. This Privacy Policy describes what information we collect when you use the Service, how we use it, who helps us process it and what choices you have.
 
-This Privacy Policy does not apply to the third-party app stores (Google Play, App Store, RuStore and others) from which you install the apps. These stores may collect and use data about you under their own policies, and we are not responsible for that data.
+This Privacy Policy does not apply to the third-party app stores (Google Play, App Store, Galaxy Store, AppGallery and others) from which you install the apps. These stores may collect and use data about you under their own policies, and we are not responsible for that data.
 
 
 DATA WE COLLECT

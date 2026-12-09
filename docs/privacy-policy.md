@@ -9,7 +9,7 @@ DATA WE COLLECT
 
 Account data
 
-You sign in with Google or Apple. From them we receive your email address, your name and, if available, your profile picture. We use your name and profile picture to show them in your account in the apps and on the website. If you use "Hide My Email" with Apple, we receive only the relay address that Apple gives us.
+You sign in with your email address and a password, or with Google or Apple. If you sign up with email, we send a one-time code to that address to confirm it and store your password only as a salted hash. If you sign in with Google or Apple, from them we receive your email address, your name and, if available, your profile picture. We use your name and profile picture to show them in your account in the apps and on the website. If you use "Hide My Email" with Apple, we receive only the relay address that Apple gives us.
 
 Your notes and files
 
@@ -145,4 +145,4 @@ CONTACTING US
 
 If you have any questions about this Privacy Policy or about your data, please contact us at privacy@thenote.app.
 
-Last updated: December 8, 2026
+Last updated: December 9, 2026

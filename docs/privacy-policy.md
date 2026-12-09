@@ -145,4 +145,4 @@ CONTACTING US
 
 If you have any questions about this Privacy Policy or about your data, please contact us at privacy@thenote.app.
 
-Last updated: December 7, 2026
+Last updated: December 8, 2026

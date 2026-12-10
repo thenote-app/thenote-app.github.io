@@ -22,7 +22,7 @@ To keep the Service reliable and secure we collect IP addresses, browser user ag
 
 Usage data
 
-We collect basic events about how the website and apps are used (for example, opening the app or clicking a button) to understand which features are useful. In the apps this is done with Google Analytics for Firebase (see "Service providers" below). On the website we use privacy-friendly Cloudflare Web Analytics and our own event tracking, which do not use cookies.
+We collect basic events about how the website and apps are used (for example, opening the app or clicking a button) to understand which features are useful. The apps send these events only to our own servers: when you open an app, it reports the installation identifier, device model and app version. The apps do not use third-party analytics. On the website we use privacy-friendly Cloudflare Web Analytics and our own event tracking, which do not use cookies.
 
 Sign-up source
 
@@ -68,7 +68,7 @@ We do not share your personal data with third parties except with the service pr
 - a cloud storage provider - storage of encrypted backups. Backups are encrypted before upload and only we hold the decryption key.
 - Resend - sending of emails: https://resend.com/legal/privacy-policy
 - Zoho Corporation - sending of emails: https://www.zoho.com/privacy.html
-- Google LLC - Sign in with Google, Firebase Authentication, Google Analytics for Firebase and Firebase Crashlytics (crash reports) in the apps: https://policies.google.com/privacy and https://firebase.google.com/support/privacy
+- Google LLC - Sign in with Google, Firebase Authentication and Firebase Crashlytics (crash reports) in the apps: https://policies.google.com/privacy and https://firebase.google.com/support/privacy
 - Apple Inc. - Sign in with Apple: https://www.apple.com/legal/privacy/
 
 

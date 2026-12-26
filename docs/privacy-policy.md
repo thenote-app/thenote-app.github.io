@@ -14,7 +14,11 @@ You sign in with your email address and a password, or with Google or Apple. If 
 Your notes and files
 
 We store the notes, links, images and files that you add to the Service so that we can sync them between your devices and the website. Your notes and files are private: they are visible only to you.
-We do not send the content of your notes or files to AI providers.
+We do not send the content of your notes or files to AI providers, unless you connect an AI app to your account yourself, as described in "Apps you connect".
+
+Apps you connect
+
+You can connect an AI app, such as Claude or ChatGPT, to your account. It gets access only after you sign in and allow it. When you use the app, it receives the notes, files, tasks and events that it needs for your request, and it can add, change or delete them if you allowed that. What the app then does with this data is covered by its own privacy policy. You can disconnect an app at any time in your TheNote.app profile.
 
 Technical data
 
@@ -145,4 +149,4 @@ CONTACTING US
 
 If you have any questions about this Privacy Policy or about your data, please contact us at privacy@thenote.app.
 
-Last updated: December 9, 2026
+Last updated: December 26, 2026
